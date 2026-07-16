@@ -101,26 +101,7 @@ Team Lead（main / mode: primary）
 | 技能 | 用途 |
 |------|------|
 | function-finished | 查询项目已完成功能清单 |
-| godot-2d-transform | Node2D 空间变换（position/rotation/scale） |
-| godot-collapsible-container | 可折叠容器 UI 布局 |
-| godot-control-anchors | Control 节点锚点定位系统 |
-| godot-control-ui-basics | 常用 UI 控件（Label/Button/TextureRect等） |
-| godot-coordinate-conversion | 局部坐标与全局坐标转换 |
-| godot-custom-signals | 自定义信号声明与发射 |
-| godot-dynamic-sizing | 动态尺寸缩放（sqrt/lerp） |
-| godot-exporting | 项目打包导出 |
-| godot-gdscript-basics | GDScript 基础语法 |
-| godot-grid-snap | 网格吸附系统 |
-| godot-grid-visualization | 网格可视化（3种方案） |
-| godot-hit-testing | 自定义点击检测（非矩形区域） |
-| godot-instancing | 场景实例化 |
-| godot-mouse-filter | Control 鼠标穿透控制 |
-| godot-nodes-scenes | 节点与场景核心概念 |
-| godot-player-input | 玩家输入处理 |
-| godot-project-organization | Godot 项目组织规范 |
-| godot-reparent | 节点父级迁移 |
-| godot-sector-calculation | 扇区等分计算与绘制 |
-| godot-signals | 信号系统（编辑器和代码连接） |
+| think-back | （技能说明） |
 
 ---
 

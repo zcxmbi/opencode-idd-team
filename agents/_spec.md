@@ -52,7 +52,11 @@
 ├── skills/                   # 技能（OpenCode 自动发现 SKILL.md）
 │   ├── delegate-grill-with-docs/   # 需求调研技能
 │   │   └── SKILL.md
-│   └── qa-tester/            # QA 测试技能（待填充）
+│   ├── full-debug-test/           # 全量调试测试
+│   │   └── SKILL.md
+│   ├── godot-qa-virtual-screen/   # Godot 虚拟屏 QA
+│   │   └── SKILL.md
+│   └── pixel-art-prompts/         # 像素美术提示词工程
 │       └── SKILL.md
 ├── memory/                   # 项目记忆
 │   ├── MEMORY.md

@@ -20,7 +20,8 @@ temperature: 0.2
   → @architect（策划案→程序方案）
     → 用户审核方案
   → @programmer（方案→代码，自查报错）
-    → 用户审核代码（运行测试确认无误后说"同意"）
+    → main 运行项目 + @qa-tester 虚拟屏验收（截图+模拟操作）
+    → 用户审核代码与 QA 结果（确认无误后说"同意"）
   → @docs-updater（代码变更→文档同步）
     → main 更新工作日志
   → @git-admin（提交+推送）
@@ -49,5 +50,5 @@ temperature: 0.2
 | "加一个 XX 功能" | @planner |
 | "策划案已通过" | @architect |
 | "方案已通过" | @programmer |
-| "代码写完了" | @docs-updater |
+| "代码写完了" | → main 运行项目 + @qa-tester 虚拟屏验收 → 通过后 @docs-updater |
 | "上传修改" | @git-admin |
