@@ -1,10 +1,5 @@
 # Agent 系统规范
 
-> 设计哲学：**"文件系统即 Agent"** —— 目录结构和文件名就是定义。
->
-> 灵感来源：[Eve](https://eve.dev)（Vercel 开源的 Agent 框架，Apache 2.0 协议）。
-> 严格遵循 OpenCode 平台规范（https://opencode.ai/docs/agents/）实现。
-
 ---
 
 ## 一、设计原则
